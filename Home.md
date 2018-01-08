@@ -1,7 +1,3 @@
-# Introduction
+Welcome to the fabrikam wiki!
 
-> Welcome to the fabrikam wiki!
-
-**Looks interesting**
-
-_Italicised_
+Looks interesting
